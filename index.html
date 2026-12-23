@@ -330,7 +330,11 @@ footer nav{display:flex;gap:20px}@media(hover:hover){footer a:hover{color:var(--
 .page .three>img{border-radius:20px}
 .page .duo{grid-template-columns:repeat(2,minmax(0,1fr))}
 .page .stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:40px}
-.swipe{display:none}
+.swipe{display:none}.swipe.show{display:block;margin-top:12px;text-align:center;color:var(--mut)}
+.page .slides{display:grid;grid-auto-flow:column;grid-auto-columns:60%;gap:12px;border-radius:20px;background:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.page .slides::-webkit-scrollbar{display:none}.page .slides>img{border-radius:20px;scroll-snap-align:center}
+@media(hover:hover){.slides{cursor:grab}.slides.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}}
+@media(max-width:640px){.page .slides{grid-auto-columns:86%}}
 .next{display:flex;flex-wrap:wrap;gap:10px;margin-top:60px}
 @media(max-width:640px){
   .page{padding-block:40px 36px}.page h2{font-size:18px;line-height:26px}
@@ -384,16 +388,18 @@ footer nav{display:flex;gap:20px}@media(hover:hover){footer a:hover{color:var(--
   <div class="white page">
     <p class="meta"><span>Landing Page / Online Course</span><span>Figma, Tilda</span></p>
     <h1>Baipket, Senior Marketer X</h1>
-    <p class="lead">Landing page for the last intake of an online marketing course. I did the structure, the design and the build.</p>
+    <p class="lead">Landing page for the last intake of an online marketing course. I came up with the whole design and built the page myself.</p>
     <a class="btn" href="https://baipket16.kz/seniorx" target="_blank" rel="noopener">Live Site</a>
     <figure class="top"><img loading="lazy" src="work/baipket-mac-2088.webp" srcset="work/baipket-mac-1392.webp 1392w, work/baipket-mac-2088.webp 2088w" sizes="(max-width:640px) calc(100vw - 88px), 696px" width="2088" height="1303" alt="Senior Marketer X landing page open on a laptop"></figure>
-    <section class="step"><p>The task</p><h2>The page had to explain the course and bring in applications.</h2><p>Baipket was opening the last intake of its Senior Marketer X course.</p></section>
+    <dl class="stats"><div><dt>Of the team’s plan reached</dt><dd>114%</dd></div></dl>
+    <section class="step"><p>The task</p><h2>Make a beautiful landing page in the brand style, with a high conversion rate.</h2><p>Baipket was opening the last intake of its Senior Marketer X course, so the page had to turn visitors into applications.</p></section>
     <section class="step"><p>First screen</p><h2>The course fits in one screen.</h2><p>It has the course name, one sentence about what you will learn, and one button. The same button returns right after the video.</p></section>
     <figure><img src="work/baipket-hero-2088.webp" srcset="work/baipket-hero-1392.webp 1392w, work/baipket-hero-2088.webp 2088w" sizes="(max-width:640px) calc(100vw - 88px), 696px" width="2088" height="1154" loading="lazy" alt="First screen of the course page: course name, one sentence, one button and a portrait of the academy’s founder"></figure>
     <section class="step"><p>Structure</p><h2>Headings ask what a student would ask.</h2><p>Who teaches? How will you study? What do you get? Each section answers one question, so the page can be read by its headings alone.</p></section>
     <figure><picture><source media="(max-width:640px)" srcset="work/baipket-steps-34-1203.webp 1203w" sizes="calc(100vw - 88px)" width="1203" height="1158"><img src="work/baipket-steps-2088.webp" srcset="work/baipket-steps-1392.webp 1392w, work/baipket-steps-2088.webp 2088w" sizes="(max-width:640px) calc(100vw - 88px), 696px" width="2088" height="1148" loading="lazy" alt="Section “How will you study?”: a row of numbered cards, each with a short text and a photo"></picture></figure>
     <section class="step"><p>Layouts</p><h2>Two layouts for two kinds of content.</h2><p>The study format is a row of numbered cards that you scroll sideways. The benefits are a grid with icons, so they can be compared at a glance.</p></section>
     <figure><picture><source media="(max-width:640px)" srcset="work/baipket-gets-phone-881.webp 881w" sizes="calc(100vw - 88px)" width="881" height="958"><img src="work/baipket-gets-1900.webp" srcset="work/baipket-gets-1392.webp 1392w, work/baipket-gets-1900.webp 1900w" sizes="(max-width:640px) calc(100vw - 88px), 696px" width="1900" height="1578" loading="lazy" alt="Section “What do you get?”: five cards with icons"></picture></figure>
+    <section class="step"><p>Result</p><h2>The team reached 114% of its plan.</h2></section>
     <div class="next"><a class="btn main" href="#case-juz40">Next Project</a><a class="btn" href="#projects">All Projects</a></div>
   </div>
 </article>
@@ -402,17 +408,18 @@ footer nav{display:flex;gap:20px}@media(hover:hover){footer a:hover{color:var(--
   <div class="white page">
     <p class="meta"><span>Product &amp; Marketing Designer</span><span>Aug 2023 – Mar 2025</span></p>
     <h1>JUZ40 ONLINE</h1>
-    <p class="lead">Study books, webinar slides, Instagram creatives, staff checklists and an error page for an online school.</p>
+    <p class="lead">Study books, webinar slides, Instagram creatives, checklists and an error page for an online school.</p>
     <figure class="top"><img loading="lazy" src="work/juz40-books-2088.webp" srcset="work/juz40-books-1392.webp 1392w, work/juz40-books-2088.webp 2088w" sizes="(max-width:640px) calc(100vw - 88px), 696px" width="2088" height="1011" alt="Three study book covers and an open spread with key facts and a table"></figure>
     <dl class="stats"><div><dt>Pages of study materials a month</dt><dd>500⁠–⁠550</dd></div><div><dt>Presentation slides a month</dt><dd>100⁠–⁠200</dd></div></dl>
-    <section class="step"><p>The task</p><h2>Lessons needed new study books all the time.</h2><p>JUZ40 ONLINE prepares students for the UNT, Kazakhstan’s national university entrance test. The team also needed design for webinars, hiring and staff training.</p></section>
-    <section class="step"><p>Study books</p><h2>With that volume, the page has to work the same way every time.</h2><p>We worked as a team, and every designer had their own subject. I handled 4⁠–⁠5 of them for six months in a row: 500⁠–⁠550 pages a month, with covers refreshed every month. The pages share the same parts: a “Remember” box for key facts, highlighted terms, and tables with small diagrams.</p></section>
-    <section class="step"><p>Webinar slides</p><h2>Viewers always know how much of the session is left.</h2><p>Another 100⁠–⁠200 slides&nbsp;a&nbsp;month. The first slide says how long the session is. A progress bar then shows how much of it has passed.</p></section>
-    <figure class="pair"><img src="work/juz40-slide-1-1400.webp" srcset="work/juz40-slide-1-684.webp 684w, work/juz40-slide-1-1400.webp 1400w" sizes="(max-width:640px) calc(100vw - 88px), 342px" width="1400" height="991" loading="lazy" style="width:100%;height:auto" alt="Opening slide of a webinar with its title, length and a progress bar"><img src="work/juz40-slide-2-1400.webp" srcset="work/juz40-slide-2-684.webp 684w, work/juz40-slide-2-1400.webp 1400w" sizes="(max-width:640px) calc(100vw - 88px), 342px" width="1400" height="990" loading="lazy" style="width:100%;height:auto" alt="Speaker slide with five career steps and a vertical progress bar"></figure>
+    <section class="step"><p>The task</p><h2>Every one of 14 subjects needed its own study book template.</h2><p>JUZ40 ONLINE prepares students for the UNT, Kazakhstan’s national university entrance test. Each subject has its own structure and its own way of presenting information, so one template could not fit them all. For a designer, that was the hardest part.</p></section>
+    <section class="step"><p>Study books</p><h2>The template follows the subject.</h2><p>In biology it is a “Remember” box for key facts, highlighted terms, and tables with small diagrams. We split the subjects across the team. I handled 4⁠–⁠5 of them for six months in a row: 500⁠–⁠550 pages a month, with covers refreshed every month.</p></section>
+    <section class="step"><p>Webinar slides</p><h2>Slides for webinars that sold the courses.</h2><p>I made another 100⁠–⁠200 slides a month. The first slide says how long the webinar is, and a progress bar shows how much is left. Near the end, a slide sends viewers to Telegram to sign up.</p></section>
+    <figure class="slides" id="slides" tabindex="0" aria-label="Four webinar slides"><img src="work/juz40-slide-1-1400.webp" srcset="work/juz40-slide-1-684.webp 684w, work/juz40-slide-1-1400.webp 1400w" sizes="(max-width:640px) calc(86vw - 76px), 418px" width="1400" height="991" loading="lazy" draggable="false" alt="Opening slide of a webinar with its title, length and a progress bar"><img src="work/juz40-slide-2-1400.webp" srcset="work/juz40-slide-2-684.webp 684w, work/juz40-slide-2-1400.webp 1400w" sizes="(max-width:640px) calc(86vw - 76px), 418px" width="1400" height="991" loading="lazy" draggable="false" alt="Speaker slide with five career steps and a vertical progress bar"><img src="work/juz40-slide-3-full-1400.webp" srcset="work/juz40-slide-3-full-684.webp 684w, work/juz40-slide-3-full-1400.webp 1400w" sizes="(max-width:640px) calc(86vw - 76px), 418px" width="1400" height="991" loading="lazy" draggable="false" alt="Question slide that asks viewers to write in the chat"><img src="work/juz40-slide-4-full-1400.webp" srcset="work/juz40-slide-4-full-684.webp 684w, work/juz40-slide-4-full-1400.webp 1400w" sizes="(max-width:640px) calc(86vw - 76px), 418px" width="1400" height="991" loading="lazy" draggable="false" alt="Slide near the end: go to Telegram and sign up by the link"></figure>
+    <p class="swipe show">Swipe to see all 4 slides</p>
     <section class="step"><p>Instagram creatives</p><h2>Stories for different goals, mostly for hiring teachers.</h2><p>Subjects, requirements and a contact number fit on one screen.</p></section>
     <figure class="three" tabindex="0" aria-label="Three Instagram stories"><img src="work/juz40-story-1-960.webp" srcset="work/juz40-story-1-448.webp 448w, work/juz40-story-1-960.webp 960w" sizes="(max-width:640px) 62vw, 224px" width="960" height="1935" loading="lazy" alt="Story inviting graduates to join a community"><img src="work/juz40-vacancy-2-960.webp" srcset="work/juz40-vacancy-2-448.webp 448w, work/juz40-vacancy-2-960.webp 960w" sizes="(max-width:640px) 62vw, 224px" width="960" height="1937" loading="lazy" alt="Vacancy story: requirements, subjects and a contact number"><img src="work/juz40-vacancy-3-960.webp" srcset="work/juz40-vacancy-3-448.webp 448w, work/juz40-vacancy-3-960.webp 960w" sizes="(max-width:640px) 62vw, 224px" width="960" height="1935" loading="lazy" alt="Vacancy story with subjects shown as tags"></figure>
     <p class="swipe">Swipe to see all 3 stories</p>
-    <section class="step"><p>Checklists for staff</p><h2>Training checklists for employees.</h2><p>This one takes design interns through three days: a product design task, a commercial design task and a final review.</p></section>
+    <section class="step"><p>Checklists</p><h2>Checklists for two groups: staff and students.</h2><p>Staff used the checklists at work, students used them to prepare for the UNT. This one is for design interns and covers three days: a product design task, a commercial design task and a final review.</p></section>
     <figure><img src="work/juz40-checklist-2088.webp" srcset="work/juz40-checklist-1392.webp 1392w, work/juz40-checklist-2088.webp 2088w" sizes="(max-width:640px) calc(100vw - 88px), 696px" width="2088" height="1040" loading="lazy" alt="Cover and open spread of the checklist for design interns"></figure>
     <section class="step"><p>Error page</p><h2>It apologises and offers two things to do.</h2><p>The page says that the service is being improved, then offers to refresh it or watch a concert. It works in Kazakh and Russian, on desktop and on a phone.</p></section>
     <figure><img src="work/juz40-error-2088.webp" srcset="work/juz40-error-1392.webp 1392w, work/juz40-error-2088.webp 2088w" sizes="(max-width:640px) calc(100vw - 88px), 696px" width="2088" height="1151" loading="lazy" alt="Error page on a laptop and a phone: a road sign with the JUZ40 logo, a short message and two buttons"></figure>
@@ -556,6 +563,27 @@ footer nav{display:flex;gap:20px}@media(hover:hover){footer a:hover{color:var(--
   addEventListener('scroll', read, { passive: true });
   addEventListener('resize', read);
   read();
+
+  // Webinar slides: with a mouse, drag the row the way you swipe it on a phone
+  const row = $('slides');
+  row.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse' || e.button) return;
+    const x = e.clientX, from = row.scrollLeft;
+    const move = m => { row.classList.add('drag'); row.scrollLeft = from - (m.clientX - x); };
+    const stop = u => {
+      removeEventListener('pointermove', move);
+      const moved = u.clientX - x, cards = [...row.children], left = row.scrollLeft;
+      if (Math.abs(moved) > 5) {
+        const at = c => Math.max(0, Math.min(c.offsetLeft - row.offsetLeft - (row.clientWidth - c.offsetWidth) / 2, row.scrollWidth - row.clientWidth));
+        const next = moved < 0 ? cards.find(c => at(c) >= left - 1) : cards.findLast(c => at(c) <= left + 1);
+        row.scrollTo({ left: at(next || cards[moved < 0 ? cards.length - 1 : 0]), behavior: calm ? 'auto' : 'smooth' });
+      }
+      setTimeout(() => row.classList.remove('drag'), calm ? 0 : 450);
+    };
+    addEventListener('pointermove', move);
+    addEventListener('pointerup', stop, { once: true });
+    addEventListener('pointercancel', stop, { once: true });
+  });
 
   // Download CV: claude.ai saves the file itself, on any other host the plain link works
   if (window.claude?.use) {
