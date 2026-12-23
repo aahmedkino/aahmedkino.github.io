@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Akmediyar Auganbay, Portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of a product designer: a narrow white column of rounded cards with a sticky grey header, local time, project covers, numbered services, a table of work experience, education, technical skills and languages, and a black contact block. Four case studies open inside the page. Laid out after the free Framer template Portfolik. Also known as an online CV.">
 <meta name="description" content="Akmediyar Auganbay, Product Designer in Almaty. I care how it looks and how it works.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Akmediyar Auganbay, Product Designer">
@@ -117,13 +116,13 @@ main{transition:opacity .4s ease-out}main.swap{opacity:0;transition:opacity .16s
 .belt img{height:auto}.belt .word{display:block;font-size:20px;font-weight:700;line-height:28px;color:#1d1d26}
 @keyframes belt{to{transform:translateX(-50%)}}
 @media(max-width:640px){
-  .hero{padding-top:66px}.intro{padding:40px calc(var(--pad) - 2px) 34px}.badge{top:12px;right:12px;height:26px;padding:0 12px;gap:8px}
-  .who{margin-bottom:22px}.who img{width:80px;height:80px}.who h2{font-size:18px;line-height:26px}
+  .hero{padding-top:66px}.intro{padding:24px calc(var(--pad) - 2px) 34px}.badge{position:static;width:max-content;height:26px;margin-top:8px;padding:0 12px;gap:8px}
+  .who{margin-bottom:24px}.who img{width:80px;height:80px}.who h2{font-size:18px;line-height:26px}
   .intro h1{font-size:30px;line-height:36px}
   .btns{flex-direction:column;margin-top:24px}.teams{margin-top:48px}
   .grid{top:auto;bottom:0;width:200px;height:270px}
 }
-@media(max-width:380px){.who{gap:14px}}
+@media(max-width:380px){.who{gap:14px}.badge{padding:0 10px;gap:6px}}
 </style>
 <div class="view" id="home-view">
 <section class="group hero" id="home">
@@ -139,10 +138,9 @@ main{transition:opacity .4s ease-out}main.swap{opacity:0;transition:opacity .16s
       <path d="M119 24h1v234h-1z" fill="url(#gv)"/><path d="M162 24h1v262h-1z" fill="url(#gv)"/><path d="M204 24h1v308h-1z" fill="url(#gv)"/><path d="M247 100h1v292h-1z" fill="url(#gv)"/>
       <path d="M12 127h274v1H12z" fill="url(#gh)"/><path d="M119 204h128v1H119z" fill="#e9ebee"/>
     </svg>
-    <p class="badge">Open to new roles</p>
     <div class="who">
       <img src="avatar-180.jpg" srcset="avatar-180.jpg 2x, avatar-270.jpg 3x" width="180" height="180" alt="Portrait of Akmediyar Auganbay">
-      <div><h2>Akmediyar Auganbay</h2><p class="role"><span id="role">Product Designer</span></p></div>
+      <div><h2>Akmediyar Auganbay</h2><p class="role"><span id="role">Product Designer</span></p><p class="badge">Open to new roles</p></div>
     </div>
     <h1>I care how it looks and how it works.</h1>
     <p class="lead mut">I design digital products, from the first idea to the final screen. I work out the structure first, then refine the visuals until both feel right.</p>
