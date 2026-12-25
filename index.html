@@ -677,5 +677,31 @@ footer nav{display:flex;gap:20px}@media(hover:hover){footer a:hover{color:var(--
 @media(prefers-reduced-motion:reduce){.js [data-in] span,.js [data-up]{opacity:1;filter:none;transform:none}}
 @media print{.js [data-in] span,.js [data-up]{opacity:1;filter:none;transform:none}}
 </style>
+<script>
+/* Visit counter (GoatCounter): no cookies, only on the live site */
+if (location.host === 'aahmedkino.github.io') {
+  window.goatcounter = { no_onload: true };
+  const hit = v => window.goatcounter.count && window.goatcounter.count(v);
+  const opened = () => {
+    const id = location.hash.startsWith('#case-') && location.hash.slice(6);
+    if (id) hit({ path: '/case/' + id, title: 'Case: ' + id });
+    return id;
+  };
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = 'https://aahmedkino.goatcounter.com/count';
+  s.onload = () => { opened() || hit({ path: '/', title: 'Home' }); };
+  document.body.append(s);
+  addEventListener('hashchange', opened);
+  addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (!a) return;
+    const h = a.getAttribute('href');
+    const name = h.endsWith('.pdf') ? 'download-cv' : h.startsWith('mailto:') ? 'click-email' : h.includes('t.me/') ? 'click-telegram' : /^https?:/.test(h) ? 'open-' + new URL(h).host : '';
+    if (name) hit({ path: name, title: name, event: true });
+  });
+}
+</script>
 </body>
 </html>
